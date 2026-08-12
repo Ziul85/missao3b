@@ -27,3 +27,16 @@ padding: 20px;
 
 h1{background-color: var(--cor-destaque);
 }
+
+button{
+background-color: var(--cor-segudaria);
+color: var(--cor-texto);
+border-radius: 15px;
+padding: 15px;
+transition: backgrond-color 0.3s;
+}
+
+button :hover{
+background-color: var(--cor-destaque);
+color: var(--cor-pricipal);
+}

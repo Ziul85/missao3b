@@ -1,42 +1,43 @@
 :root{
-    --cor-fundo: rgb(231, 200, 89);
-    --cor-pricipal: rgb(83, 176, 237);
-    --cor-segudaria: rgb(31, 173, 31);
-    --cor-destaque: rgb(231, 173, 31);
-    --cor-texto: black;
+    --cor-fundo: #482606 ;
+    --cor-principal: #8ded33 ;
+    --cor-secundaria: #e0e01a; 
+    --cor-destaque: #5a6ab1;
+    --cor-texto: #0fbbd9;
 
 }
 
-body{
-background-color: var(--cor-fundo);
-color: var(--cor-destaque);
-display: flex;
-justify-content: center;
-align-items: center;
-min-height: 100vh;
-
+body {
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
 }
 
-.caixap{
-background-color: var(--cor-pricipal);
-width: 90%;
-max-width: 600px;
-text-align: center;
-padding: 20px;
+.caixa-principal{
+    background-color: var(--cor-principal);
+    width: 90%;
+    max-width: 600px;
+    text-align: center;
+    padding: 20px;
 }
 
-h1{background-color: var(--cor-destaque);
+h1{
+    color: var(--cor-destaque);
 }
 
-button{
-background-color: var(--cor-segudaria);
-color: var(--cor-texto);
-border-radius: 15px;
-padding: 15px;
-transition: backgrond-color 0.3s;
+button {
+    background-color: var(--cor-secundaria);
+    color: var(--cor-texto);
+    border: none;
+    border-radius: 15px;
+    padding: 15px;
+    transition: background-color 0.3s;
 }
 
-button :hover{
-background-color: var(--cor-destaque);
-color: var(--cor-pricipal);
+button:hover{
+    background-color: var(--cor-destaque);
+    color: var(--cor-principal);
 }
